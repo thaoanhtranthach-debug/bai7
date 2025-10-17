@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LAB5_GUI", "LAB5_GUI\LAB5_GUI.csproj", "{35F8B2CA-AC55-4568-A943-DBB689CD1AA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LAB5_DAL", "LAB5_DAL\LAB5_DAL.csproj", "{F1A22797-6F3D-4023-A81E-D9DDF548CA50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LAB5_BUS", "LAB5_BUS\LAB5_BUS.csproj", "{FE87B15F-B372-4E3A-8DB2-F8448A93CE9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35F8B2CA-AC55-4568-A943-DBB689CD1AA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35F8B2CA-AC55-4568-A943-DBB689CD1AA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35F8B2CA-AC55-4568-A943-DBB689CD1AA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35F8B2CA-AC55-4568-A943-DBB689CD1AA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1A22797-6F3D-4023-A81E-D9DDF548CA50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1A22797-6F3D-4023-A81E-D9DDF548CA50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1A22797-6F3D-4023-A81E-D9DDF548CA50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1A22797-6F3D-4023-A81E-D9DDF548CA50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE87B15F-B372-4E3A-8DB2-F8448A93CE9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE87B15F-B372-4E3A-8DB2-F8448A93CE9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE87B15F-B372-4E3A-8DB2-F8448A93CE9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE87B15F-B372-4E3A-8DB2-F8448A93CE9F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87F80417-6913-444F-ACFA-968218CEE6ED}
+	EndGlobalSection
+EndGlobal
